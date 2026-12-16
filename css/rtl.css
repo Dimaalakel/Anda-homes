@@ -1,0 +1,82 @@
+/* Arabic typography and right-to-left layout */
+
+[dir="rtl"] * {
+  letter-spacing: 0;
+}
+
+[dir="rtl"] #home:after {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] summary:after {
+  float: left;
+}
+
+[dir="rtl"] body {
+  font:
+    350 17px/1.95 Alex,
+    sans-serif;
+}
+
+[dir="rtl"] header {
+  font-size: 15px;
+}
+
+[dir="rtl"] #photo {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] .controls svg {
+  transform: rotate(180deg);
+}
+
+[dir="rtl"] .tag,
+[dir="rtl"] small {
+  font-size: 15px;
+}
+
+[dir="rtl"] .scroll {
+  font-size: 14px;
+}
+
+[dir="rtl"] h1 {
+  font: 300 min(7.2vw, 12vh)/1.25 Alex;
+}
+
+[dir="rtl"] h1 em {
+  transform: none;
+  font: 1.44em/1.18 Aref;
+  margin: 0;
+}
+
+[dir="rtl"] h1 em:after {
+  width: 0.085em;
+  height: 0.085em;
+  margin-inline-start: 0.1em;
+}
+
+[dir="rtl"] .explore {
+  font-size: 16px;
+  padding-block: 11px;
+  margin-top: 48px;
+}
+
+[dir="rtl"] h2 {
+  line-height: 1.5;
+  font-size: clamp(30px, 3.55vw, 74px);
+}
+
+[dir="rtl"] h2 em {
+  font: 1.24em/1.5 Aref;
+}
+
+[dir="rtl"] h3,
+[dir="rtl"] summary {
+  line-height: 1.65;
+  font-weight: 450;
+}
+
+[dir="rtl"] .person a,
+[dir="rtl"] footer a {
+  text-align: right;
+}

@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anda Homes | Istanbul Real Estate</title>
+    <link rel="preload" as="image" href="assets/images/istanbul.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/rtl.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/translations.js"></script>
+    <script defer src="js/slider.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <a href="#home"><img src="assets/icons/logo.svg" alt="Anda Homes" /></a>
+      <nav id="links">
+        <a data-text="headerLink1" href="#about">Who We Are</a>
+        <a data-text="headerLink2" href="#services">What We Do</a>
+        <a data-text="headerLink3" href="#portfolio">Portfolio</a>
+        <a data-text="headerLink4" href="#people">Our People</a>
+        <a data-text="headerLink5" href="#approach">Our Approach</a>
+      </nav>
+      <div class="actions">
+        <button id="language">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <ellipse cx="12" cy="12" rx="4.5" ry="10" />
+            <path d="M2 12H22" />
+          </svg>
+          <span data-text="headerLanguage1">العربية</span>
+        </button>
+        <a data-text="headerLink6" class="pill" href="#contact">Get in Touch</a>
+        <button
+          aria-expanded="false"
+          aria-controls="links"
+          data-label="headerLabel1"
+          id="menu"
+          aria-label="Menu"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+    <main>
+      <!-- HERO -->
+      <div id="home">
+        <div id="photo">
+          <img class="current" alt="" src="assets/images/istanbul.jpg" />
+          <img alt="" src="assets/images/villa.jpg" />
+          <img alt="" src="assets/images/apartment.jpg" />
+        </div>
+        <div class="intro">
+          <div data-text="heroTag1" class="tag">
+            Real Estate · Investment · Lifestyle
+          </div>
+          <h1>
+            <span data-text="heroHeadline1">Beyond the</span>
+            <em data-text="heroAccent1">norm</em>
+          </h1>
+          <a class="explore" href="#portfolio">
+            <svg
+              viewBox="0 0 18 18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.35"
+            >
+              <rect x="1" y="1" width="6" height="6" rx="1" />
+              <rect x="11" y="1" width="6" height="6" rx="1" />
+              <rect x="1" y="11" width="6" height="6" rx="1" />
+              <rect x="11" y="11" width="6" height="6" rx="1" />
+            </svg>
+            <span data-text="heroLink1">Explore Portfolio</span>
+          </a>
+        </div>
+        <div class="bottom row">
+          <a class="scroll" href="#about">
+            <b></b>
+            <span data-text="heroLink2">Scroll to explore</span>
+          </a>
+          <div class="controls">
+            <button data-label="heroLabel1" aria-label="Previous image">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M3 12H21M14 5L21 12L14 19"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                />
+              </svg>
+            </button>
+            <button data-label="heroLabel2" aria-label="Next image">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M3 12H21M14 5L21 12L14 19"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                />
+              </svg>
+            </button>
+            <div id="count" aria-live="polite">
+              <span id="position">01</span>
+              <i><span id="progress"></span></i>
+              <span id="total">03</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ABOUT -->
+      <section id="about" class="grid">
+        <div>
+          <small data-text="aboutSection1">Who We Are</small>
+          <h2>
+            <span data-text="aboutTitle1">More than real estate.</span>
+            <em data-text="aboutAccent1">A trusted partnership.</em>
+          </h2>
+          <p data-text="aboutDescription1">
+            Based in Istanbul, Anda Homes helps you buy, rent and invest in
+            property. We start with how you want to live or what you want your
+            investment to achieve, then narrow the search together.
+          </p>
+          <span class="signature" dir="ltr">Anda Homes</span>
+        </div>
+        <img loading="lazy" src="assets/images/courtyard.jpg" alt="" />
+      </section>
+      <!-- SERVICES -->
+      <section class="dark" id="services">
+        <small data-text="servicesSection1">What We Do</small>
+        <h2>
+          <span data-text="servicesTitle1">Our expertise.</span>
+          <em data-text="servicesAccent1">Your opportunities.</em>
+        </h2>
+        <div class="grid">
+          <img loading="lazy" src="assets/images/bosphorus.jpg" alt="" />
+          <div>
+            <details name="service" open>
+              <summary data-text="servicesService1">Property Sales</summary>
+              <p data-text="servicesDescription1">
+                Compare locations, floor plans and prices, then arrange viewings
+                for your shortlist.
+              </p>
+            </details>
+            <details name="service">
+              <summary data-text="servicesService2">Property Rentals</summary>
+              <p data-text="servicesDescription2">
+                Find a home that fits your daily commute, preferred
+                neighbourhood and monthly budget.
+              </p>
+            </details>
+            <details name="service">
+              <summary data-text="servicesService3">
+                Investment Advisory
+              </summary>
+              <p data-text="servicesDescription3">
+                Compare residential and commercial options by expected rent,
+                ongoing costs and your time horizon.
+              </p>
+            </details>
+            <details name="service">
+              <summary data-text="servicesService4">
+                Citizenship &amp; Residency
+              </summary>
+              <p data-text="servicesDescription4">
+                Discuss your relocation plans and the questions to take to a
+                qualified immigration adviser.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <!-- PORTFOLIO -->
+      <section id="portfolio">
+        <small data-text="portfolioSection1">Portfolio</small>
+        <h2>
+          <span data-text="portfolioTitle1">Exceptional properties.</span>
+          <em data-text="portfolioAccent1">Extraordinary living.</em>
+        </h2>
+        <div class="cards">
+          <article>
+            <button
+              data-label="portfolioLabel1"
+              class="view"
+              aria-label="Enlarge Luxury Residences"
+            >
+              <img loading="lazy" src="assets/images/villa.jpg" alt="" />
+            </button>
+            <h3 data-text="portfolioName1">Luxury Residences</h3>
+            <p data-text="portfolioDescription1">
+              Private villas with outdoor living spaces and open views.
+            </p>
+          </article>
+          <article>
+            <button
+              data-label="portfolioLabel2"
+              class="view"
+              aria-label="Enlarge City Centre Living"
+            >
+              <img loading="lazy" src="assets/images/apartment.jpg" alt="" />
+            </button>
+            <h3 data-text="portfolioName2">City Centre Living</h3>
+            <p data-text="portfolioDescription2">
+              Apartments close to transport, shops and everyday essentials.
+            </p>
+          </article>
+          <article>
+            <button
+              data-label="portfolioLabel3"
+              class="view"
+              aria-label="Enlarge Commercial Investments"
+            >
+              <img loading="lazy" src="assets/images/offices.jpg" alt="" />
+            </button>
+            <h3 data-text="portfolioName3">Commercial Investments</h3>
+            <p data-text="portfolioDescription3">
+              Office space in Istanbul’s business districts.
+            </p>
+          </article>
+        </div>
+        <p data-text="portfolioDescription4">
+          Images are illustrative. Contact our team for current listings.
+        </p>
+      </section>
+      <!-- TEAM -->
+      <section id="people" class="grid">
+        <div>
+          <small data-text="teamSection1">Our People</small>
+          <h2>
+            <span data-text="teamTitle1">The people behind</span>
+            <em data-text="teamAccent1">your investment.</em>
+          </h2>
+        </div>
+        <div>
+          <div class="person">
+            <h3 data-text="teamName1">Amr Salhani</h3>
+            <span data-text="teamRole1">CEO &amp; Founder</span>
+            <a dir="ltr" href="mailto:Amr.salhani@andahomes.net">
+              Amr.salhani@andahomes.net
+            </a>
+          </div>
+          <div class="person">
+            <h3 data-text="teamName2">Beshr Salhani</h3>
+            <span data-text="teamRole2">Sales Manager</span>
+            <a dir="ltr" href="mailto:Beshr.salhani@andahomes.net">
+              Beshr.salhani@andahomes.net
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- APPROACH -->
+      <section id="approach">
+        <small data-text="approachSection1">Our Approach</small>
+        <h2>
+          <span data-text="approachTitle1">Your vision.</span>
+          <em data-text="approachAccent1">Our expertise.</em>
+        </h2>
+        <div class="grid">
+          <div class="step">
+            <span>01</span>
+            <div>
+              <h3 data-text="approachName1">Understanding your needs</h3>
+              <p data-text="approachDescription1">
+                We agree on a budget, timeline and the features that matter most
+                to you.
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <span>02</span>
+            <div>
+              <h3 data-text="approachName2">Finding the right property</h3>
+              <p data-text="approachDescription2">
+                We shortlist properties and visit them with you.
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <span>03</span>
+            <div>
+              <h3 data-text="approachName3">Managing the purchase</h3>
+              <p data-text="approachDescription3">
+                We coordinate next steps with you through to handover.
+              </p>
+            </div>
+          </div>
+          <div class="step">
+            <span>04</span>
+            <div>
+              <h3 data-text="approachName4">Beyond the purchase</h3>
+              <p data-text="approachDescription4">
+                Your adviser stays available for questions about your property
+                or a future rental.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- CONTACT -->
+    <footer id="contact">
+      <div class="grid">
+        <div>
+          <small data-text="contactSection1">Get in Touch</small>
+          <h2>
+            <span data-text="contactTitle1">Your next chapter</span>
+            <em data-text="contactAccent1">starts here.</em>
+          </h2>
+        </div>
+        <div>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Kolektif+House+Levent+Istanbul"
+          >
+            Kolektif House, Esentepe, Talatpaşa Cd. No. 5/1
+            <br />
+            Levent, Istanbul, Türkiye
+          </a>
+          <a dir="ltr" href="tel:+905010000881">+90 501 0000 881</a>
+          <a href="mailto:Beshr.salhani@andahomes.net">
+            Beshr.salhani@andahomes.net
+          </a>
+        </div>
+      </div>
+      <div class="row">
+        <a href="#home"><img src="assets/icons/logo.svg" alt="Anda Homes" /></a>
+        <span>© 2026 Anda Homes</span>
+      </div>
+    </footer>
+    <!-- GALLERY -->
+    <dialog aria-labelledby="caption">
+      <button data-label="galleryLabel1" aria-label="Close">×</button>
+      <img alt="" />
+      <h3 id="caption"></h3>
+    </dialog>
+  </body>
+</html>
