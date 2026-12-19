@@ -7,7 +7,8 @@ function initLanguage() {
     root.lang = lang;
     document.title = copy.pageTitle;
     document.querySelectorAll("[data-text]").forEach((element) => {
-      element.textContent = copy[element.dataset.text];
+      const key = element.dataset.text;
+      element.textContent = copy[key] ?? translations.en[key] ?? element.textContent;
     });
     document
       .querySelectorAll("[data-label]")
