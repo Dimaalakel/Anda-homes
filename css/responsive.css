@@ -64,10 +64,6 @@
     font-size: 0;
     gap: 0;
   }
-  .controls button {
-    width: 42px;
-    height: 42px;
-  }
   i {
     width: 60px;
   }
@@ -174,9 +170,6 @@
     margin-top: 34px;
     font-size: 14px;
     padding: 12px 21px;
-  }
-  .controls {
-    gap: 7px;
   }
   #count {
     display: none;

@@ -50,29 +50,22 @@ function initNavigation() {
   });
 }
 
-function initPortfolio() {
-  const dialog = document.querySelector("dialog");
-  const image = dialog.querySelector("img");
-  const caption = dialog.querySelector("#caption");
-  document.querySelectorAll(".view").forEach((button) => {
-    button.addEventListener("click", () => {
-      image.src = button.querySelector("img").src;
-      caption.textContent = button
-        .closest("article")
-        .querySelector("h3").textContent;
-      image.alt = caption.textContent;
-      dialog.showModal();
-    });
-  });
-  dialog
-    .querySelector("button")
-    .addEventListener("click", () => dialog.close());
-  dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) dialog.close();
-  });
+function initServiceLinks() {
+  function openService() {
+    const service = document.getElementById(location.hash.slice(1));
+    if (service?.matches("#services details")) service.open = true;
+  }
+  window.addEventListener("hashchange", openService);
+  document.querySelectorAll('footer a[href^="#service-"]').forEach((link) =>
+    link.addEventListener("click", () => {
+      document.getElementById(link.hash.slice(1)).open = true;
+    }),
+  );
+  openService();
 }
 
 initLanguage();
 initNavigation();
 initSlider();
-initPortfolio();
+
+initServiceLinks();

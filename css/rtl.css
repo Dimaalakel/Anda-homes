@@ -26,10 +26,6 @@
   transform: scaleX(-1);
 }
 
-[dir="rtl"] .controls svg {
-  transform: rotate(180deg);
-}
-
 [dir="rtl"] .tag,
 [dir="rtl"] small {
   font-size: 15px;

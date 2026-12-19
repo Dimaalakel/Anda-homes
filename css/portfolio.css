@@ -1,0 +1,299 @@
+/* Edge light and photographic backgrounds */
+#home:after {
+  background:
+    linear-gradient(90deg, #061124bb, transparent 78%),
+    linear-gradient(#040c1db0, transparent 32%, transparent 57%, #020b1bbb);
+}
+section,
+footer {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+section:before,
+footer:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+#about:before,
+#portfolio:before,
+#approach:before {
+  background:
+    radial-gradient(ellipse at 105% 28%, #cb61312b, transparent 44%),
+    radial-gradient(ellipse at -12% 72%, #47668f38, transparent 49%),
+    linear-gradient(115deg, #fbfbfd, #fff 55%, #f2f3f7);
+}
+#portfolio:before {
+  transform: scaleX(-1);
+}
+#people,
+#services,
+footer {
+  background: #0a1933;
+}
+#people:before,
+#services:before,
+footer:before {
+  background:
+    linear-gradient(95deg, #08142af5 2%, #0f2348e8 48%, #0f23487a),
+    url("../assets/images/offices.jpg") center / cover;
+}
+#people:before {
+  background:
+    radial-gradient(ellipse at 0% 0%, #294d74aa, transparent 60%),
+    linear-gradient(135deg, #0f2348f7, #091930ed),
+    url("../assets/images/istanbul.jpg") center/cover;
+}
+.dark em,
+.dark summary:after {
+  color: #ed936a;
+}
+#about img {
+  object-fit: cover;
+  object-position: center;
+  box-shadow: 0 22px 65px #08172d26;
+}
+#services .grid {
+  align-items: start;
+}
+#services img {
+  aspect-ratio: 4/5;
+}
+#services p {
+  max-width: none;
+  line-height: 1.86;
+}
+details {
+  scroll-margin-top: 36px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+#approach .grid {
+  align-items: start;
+  gap: 2vw 6vw;
+}
+.step p {
+  line-height: 1.85;
+}
+.step > span {
+  font-family: P;
+}
+#portfolio article > span {
+  font-size: 14px;
+  color: #9e4424;
+  display: block;
+  margin-bottom: 6px;
+}
+.view:after {
+  content: "";
+  background: #07172c99
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M7 4L21 12L7 20Z'/%3E%3C/svg%3E")
+    center/48% no-repeat;
+  width: 52px;
+  height: 52px;
+}
+.view:hover:after {
+  background-color: var(--orange);
+}
+.cards .view img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
+  aspect-ratio: 4/5;
+}
+.watch {
+  display: inline-block;
+  border-bottom: 1px solid var(--orange);
+  padding-bottom: 3px;
+  font-size: 14px;
+}
+.watch:hover {
+  color: var(--orange);
+}
+/* Team portraits use the original photos, cropped only in the layout. */
+.team {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.6vw;
+}
+.portrait {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  border-radius: 14px;
+  background: linear-gradient(150deg, #24486b, #091c37);
+}
+.portrait img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  object-position: center top;
+  border-radius: 0;
+}
+.portrait .monogram {
+  width: 64%;
+  height: 100%;
+  margin: auto;
+  object-fit: contain;
+}
+.portrait img[src$="amr.jpg"] {
+  scale: 1.93;
+  transform-origin: 52% 42%;
+}
+.portrait img[src$="beshr.jpg"] {
+  scale: 1.67;
+  transform-origin: 57% 32%;
+}
+.portrait img[src$="aghiad.png"] {
+  object-position: 83% top;
+  height: calc(101% + 1px);
+}
+.portrait img[src$="yousef.png"] {
+  scale: 1.08;
+  transform-origin: 50% 0;
+}
+.team h3 {
+  font-size: clamp(18px, 1.48vw, 28px);
+  margin: 20px 0 6px;
+  font-weight: 400;
+}
+.team p {
+  font-size: 15px;
+  color: #dfebfa;
+  margin: 0;
+}
+/* Company footer */
+footer:before {
+  background:
+    linear-gradient(110deg, #0d1832 5%, #15294dfa 65%, #0c1c36ec),
+    url("../assets/images/office.jpg") right/cover;
+}
+.columns {
+  display: grid;
+  grid-template-columns: 1.25fr 0.8fr 1fr 1.12fr;
+  gap: 3vw;
+}
+.columns h3 {
+  font-size: 19px;
+  font-weight: 400;
+  letter-spacing: 0;
+  margin-bottom: 22px;
+}
+footer a,
+footer p {
+  font-size: 15px;
+  line-height: 1.85;
+  text-decoration: none;
+  color: #d6deec;
+  overflow-wrap: anywhere;
+}
+footer a {
+  margin: 7px 0;
+}
+.columns > div:first-child > a {
+  margin: 0 0 20px;
+}
+[data-text="motto"] {
+  font: 32px/1.65 B;
+  color: #ed936a;
+}
+[dir="rtl"] [data-text="motto"] {
+  font: 27px/1.6 Aref;
+}
+.socials {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+.socials a {
+  display: grid;
+  place-items: center;
+  background: #ffffff12;
+  border-radius: 7px;
+  width: 38px;
+  height: 38px;
+  margin: 0;
+}
+.socials svg {
+  width: 19px;
+  fill: currentColor;
+}
+.socials b {
+  font: bold 21px Arial;
+}
+@media (max-width: 1120px) {
+  .columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 38px;
+  }
+  .team {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px 20px;
+  }
+}
+@media (max-width: 720px) {
+  #services img {
+    aspect-ratio: 1.6;
+  }
+  .cards .view img {
+    aspect-ratio: 1.45;
+  }
+  .team {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 14px;
+  }
+  .team h3 {
+    font-size: 17px;
+    margin-top: 14px;
+  }
+  .team p {
+    font-size: 14px;
+  }
+  .columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 16px;
+  }
+  .columns > div:first-child,
+  .columns > div:last-child {
+    grid-column: 1/-1;
+  }
+  footer a,
+  footer p {
+    font-size: 14px;
+  }
+  #approach .grid {
+    gap: 0;
+  }
+  #home:after {
+    background:
+      linear-gradient(90deg, #05102791, transparent),
+      linear-gradient(#030d20a6, #07132929 26%, #05112850 60%, #040d1de3);
+  }
+}
+.portrait .monogram {
+  object-position: center;
+}
+
+/* Keep the waterfront and interiors in view across both card ratios. */
+.cards [data-video="lxdvNC79BNA"] img {
+  object-position: 68% center;
+}
+.cards [data-video="UgB9otgFOkU"] img {
+  object-position: center 56%;
+}
+.cards [data-video="-M1HiJF1OWY"] img {
+  object-position: center 60%;
+}
